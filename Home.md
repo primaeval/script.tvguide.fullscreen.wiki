@@ -1,9 +1,11 @@
 
+# TV Guide Fullscreen
+
 Possibly the most powerful Kodi TV Guide in the world. ;)
 
 *requires an xmltv data source
 
-# Features
+## Features
 
 * Built-in Addon browser. Use any stream from any addon for any channel. (click to select addon)
 * User configurable Categories.
