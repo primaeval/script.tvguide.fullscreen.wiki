@@ -90,20 +90,31 @@ Local network mapping.m3u file location.
 ### m3u Url [`mapping.m3u.url`] 
 Internet mapping.m3u url.
 ## Logos
+If you are lucky your xmltv file will contain urls for channel logos. If not you will have to make or find a folder with logos that correspond to the channel names in the xmltv file.
 ###  [``] 
 ### Enable Channel Logos [`logos.enabled`] 
+Show the channel logos if they can be found. If not just show a text string with the channel name in the main epg.
 ### External Logo Source [`logos.source`] 
+Use a local network or internet path for the logo folder.
 ### Logos Folder [`logos.folder`] 
+Local logo folder.
 ### Logos Url [`logos.url`] 
+Internet logo folder url.
 ### Keep Last Channel Logo Mapping [`logos.keep`] 
+If you have used the "TVGF \ Channels \ Logo" functions to map up logos to channel names turn this on to prevent losing the customization on the next xmltv update.
 ###  [``] 
 ### Use xmltv Logos [`xmltv.logos`] 
+Use the channel logos from the xmltv file if they exist.
 ### Use Addon Folder Logos [`addon.logos`] 
+Use logos from addons streams if they exist.
 ###  [``] 
 ### Use TheLogoDB.com Logos [`thelogodb`] 
+Look up channel logos from the TheLogoDB.com always, if missing or never. Channel name matching is hit and miss.
 ### Delete TheLogoDB.com Cache [`RunScript($CWD/ResetDatabase.py, 4)`] 
+Delete TheLogoDB.com logo cache in "userdata\addon_data\script.tvguide.fullscreen\logos".
 ###  [``] 
 ### Crop and Resize Logo Folder [`RunScript($CWD/ResizeLogos.py)`] 
+Crop and Resize the logos in the logo folder to fit the current epg channels per page size. This works fine in Jarvis but was having some problems resizing images with the PIL python library in Krypton. If the logos don't resize properly use Jarvis.
 ## Playback
 ### Use highest bandwidth stream from m3u url (Krypton+ fix) [`m3u.read`] 
 ###  [``] 
