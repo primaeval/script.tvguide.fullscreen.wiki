@@ -41,30 +41,54 @@ User name for authentication.
 ### Password [`password`] 
 Password for authentication.
 ### Import addons.ini will overwrite added addon folders! [``] 
+If you set up all your channel to stream mappings on one device and want to sync the rest of your devices with that device this could be useful.
 ### Import addons.ini [`addons.ini.enabled`] 
+addons.ini is the main magic file that let's you map an xmltv channel to an addon stream. This setting will import addons.ini from an external location. You can merge it or let it overwrite your local addons.ini file.
 ### addons.ini Source [`addons.ini.type`] 
+addons.ini source location: local or internet server.
 ### addons.ini File [`addons.ini.file`] 
+addons.ini local file location. On your device or local network.
 ### addons.ini Url [`addons.ini.url`] 
+addons.ini server url.
 ### Overwrite or Merge Local addons.ini [`addons.ini.overwrite`] 
+Overwrite your addons.ini file or just merge the new file from the server. 
 ### Enable addons.ini m3u Playlist Subscriptions [`addons.ini.subscriptions`] 
+This will let you add several m3u playlists to the addons.ini file.
 ### Manage addons.ini m3u Playlist Subscriptions [`RunScript($CWD/subscriptions.py)`] 
+Add and remove m3u playlists from the subscription list.
 ### Refresh may take some time! [``] 
 ### Refresh Addon Folders [`RunScript($CWD/ReloadAddonFolders.py)`] 
+Force refreshing all the Folders that you have added to addons.ini in "TVGF \ Menu \ Stream Setup \ Browse \ <addon> \ <folder> \ Add Folder"
 ### Categories can be created via context menu [``] 
+Categories in this section are Channel Categories that can filter your channels by a user defined category. eg Sports or Kids.
 ### Import categories.ini [`categories.ini.enabled`] 
+Load Channel Categories from an external file.
 ### categories.ini Source [`categories.ini.type`] 
+categories.ini source type: local network or internet.
 ### categories.ini File [`categories.ini.file`] 
+Local device or network categories.ini file.
 ### categories.ini Url [`categories.ini.url`] 
+Internet url for categories.ini file.
 ### Remember Last Category [`categories.remember`] 
+Restart TVGF with the last Channel Category still selected.
 ### Channel Mappings [``] 
+Channel Mappings map the xmltv channel name to an addon stream or url. You can force the mappings in this section.
 ### Import mapping.ini [`mapping.ini.enabled`] 
+Import a channel to stream mapping.ini file on start.
 ### mapping.ini Source [`mapping.ini.type`] 
+mappings.ini local or internet location.
 ### mapping.ini File [`mapping.ini.file`] 
+mappings.ini local network file.
 ### mapping.ini Url [`mapping.ini.url`] 
+mappings.ini internet url.
 ### Import m3u [`mapping.m3u.enabled`] 
+Use an .m3u file for the channel mapping file mapping.m3u
 ### m3u Source [`mapping.m3u.type`] 
+Internet or local network mapping.m3u location.
 ### m3u File [`mapping.m3u.file`] 
+Local network mapping.m3u file location.
 ### m3u Url [`mapping.m3u.url`] 
+Internet mapping.m3u url.
 ## Logos
 ###  [``] 
 ### Enable Channel Logos [`logos.enabled`] 
