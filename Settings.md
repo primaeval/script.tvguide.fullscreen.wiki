@@ -23,6 +23,7 @@ Save yourself a ton of time and bandwidth. This will look for the compressed xml
 ### md5 Check (Urls only) [`md5`] 
 Another great time and bandwidth saver. If you have control of your xmltv server make an .md5 file of the source xmltv file on every update. The new xmltv file will only be downloaded when it changes.
 ### Reset on Start [`xmltv.refresh`] 
+This will clean out most of the xmltv related tables in the source.db internal file on the next start. It is useful when you change xmltv files and have some left-over channels with no program data. There are more reset functions in the Reset Database tab. If you really get stuck delete everything manually in the addon_data\script.tvguide.fullscreen folder.
 ### 30128 [`xmltv.interval`] 
 ### Treat 4 Digit Program Date as Movie [`xmltv.date`] 
 ###  [``] 
