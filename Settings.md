@@ -23,14 +23,23 @@ Save yourself a ton of time and bandwidth. This will look for the compressed xml
 ### md5 Check (Urls only) [`md5`] 
 Another great time and bandwidth saver. If you have control of your xmltv server make an .md5 file of the source xmltv file on every update. The new xmltv file will only be downloaded when it changes.
 ### Reset on Start [`xmltv.refresh`] 
+**Turn this off after one restart or your channel mappings will keep getting reset!**
+
 This will clean out most of the xmltv related tables in the source.db internal file on the next start. It is useful when you change xmltv files and have some left-over channels with no program data. There are more reset functions in the Reset Database tab. If you really get stuck delete everything manually in the addon_data\script.tvguide.fullscreen folder.
-### 30128 [`xmltv.interval`] 
+
+### File Download Interval [`xmltv.interval`] 
+How often the guide will try to download a new xmltv file on start. "Every start" can be useful for trouble shooting. Turn it on once to force an xmltv reload. The preferred and least intrusive way to update the xmltv data is in "Startup \ Background Update Service".
 ### Treat 4 Digit Program Date as Movie [`xmltv.date`] 
-###  [``] 
+The only way to identify some Movies is if they have a 4 digit year in the date field. Use this if that is how your xmltv data is formatted. Others have the year in the title eg "Star Wars (1977)".
+
 ## Optional
+More server data but optional.
 ### Authentication [`authentication`] 
+Try to use the user and password below to grab the xmltv file and other ini files in this page.
 ### User [`user`] 
+User name for authentication.
 ### Password [`password`] 
+Password for authentication.
 ### Import addons.ini will overwrite added addon folders! [``] 
 ### Import addons.ini [`addons.ini.enabled`] 
 ### addons.ini Source [`addons.ini.type`] 
