@@ -143,21 +143,34 @@ Fixed number of digits to look for before playing the channel.
 If you don't generate your own xmltv file you can use this to set the numeric xmltv ids. The file ends up in "userdata\addon_data\script.tvguide.fullscreen\channel_id_shortcut.ini"
 ###  [``] 
 ### Always Open Menu on Play (Good for Touch Devices) [`play.menu`] 
+If you have a dearth of buttons on your remote or a touch device this is a good option to choose to get to the Menu.
 ###  [``] 
 ### Always Choose Channel if Alternative Streams Exist [`play.alt.choose`] 
+I think this option will pop up the Choose Stream dialog if you press enter on an already playing channel. (CHECK)
 ### Try Other Alternative Streams if Play Fails [`play.alt.continue`] 
+Try to play the Alternative Streams if the first one fails after a timeout.
 ### Use Alternative Streams as a Fallback Only [`play.alt.fallback`] 
+If you have a Primary and Alterative Streams set for a channel you usually get a dialog to choose which one to play. This will just play the Primary but try the Alternative Streams if it fails to play.
 ###  [``] 
-### 30119 [``] 
-### 30118 [`enable.osd`] 
-### 30120 [`alternative.playback`] 
+### Disabling the OSD menu may fix video stuttering [``] 
+Also try turning off Surface Codec in "Kodi \ System \ Player \ Videos \ Processing".
+### Enable OSD menu [`enable.osd`] 
+If you turn this off the streams will play with the normal Kodi video osd menus with Play controls and all the other Video and Audio menus. If you use the TVGF Osd you can get to the Kodi Osd with the Fullscreen button which is TAB on desktop devices.
+### Use alternative streaming method (required for some addons). [`alternative.playback`] 
+This will try to play streams using `xbmc.executebuiltin('XBMC.RunPlugin(%s)' % url)`. Some addons need this method. You can also set individual addon Folders or Urls to use this method in "TVGF \ Browse \\\ Add Folder"
 ### Playback OSD and Timeout are Cumulative [``] 
+Timeouts for the "Try Other Alternative Streams if Play Fails" options above.
 ### Playback OSD (seconds) [`playback.osd.timeout`] 
+How long to always show the OSD after you start playing a channel.
 ### Playback Timeout (seconds) [`playback.timeout`] 
+How long to give an addon to play a channel before going on to the next one or giving up.
 ###  [``] 
 ### Stop Playing on Exit [`stop.on.exit`] 
+Keep playing a stream when you exit out TVGF. Good if you want to look for something else to watch while the current channel keeps playing.
 ### Start Playback in Background/Window [`play.minimized`] 
+Usually playback will start in a Fullscreen window with Osd. Use this for testing channels by having them start in the epg window, either in the background or the small PIP window.
 ### Exit from EPG on Back Button [`exit.on.back`] 
+When a channel is playing the Back button will flip between the epg and the fullscreen osd video. Use this for Back to exit TVGF from the epg when playing a channel.
 ## Appearance
 ### Skin Type [`skin.source`] 
 ### Skin [`skin`] 
