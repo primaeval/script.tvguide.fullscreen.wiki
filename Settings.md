@@ -11,11 +11,17 @@ A Readme file with help on setting up External Players or launching Python Scrip
 ### Enable help/question mark for invisible buttons [`help.invisiblebuttons`] 
 Currently only working in the White Snow addon. It shows an overlay of the invisible buttons in the epg and osd for navigation.
 ## Source
+This is the most important page in the Settings.
 ### XMLTV Source [`xmltv.type`] 
+XMLTV file source. File is for local content on your device or home network. Url is an internet server.
 ### XMLTV File [`xmltv.file`] 
+XMLTV file location.
 ### XMLTV Url [`xmltv.url`] 
+XMLTV file url.
 ### Look for .gz Files (Urls only) [`gz`] 
+Save yourself a ton of time and bandwidth. This will look for the compressed xmltv file in the same location with a .gz suffix. If your server does automatic compression you probably can turn this off.
 ### md5 Check (Urls only) [`md5`] 
+Another great time and bandwidth saver. If you have control of your xmltv server make an .md5 file of the source xmltv file on every update. The new xmltv file will only be downloaded when it changes.
 ### Reset on Start [`xmltv.refresh`] 
 ### 30128 [`xmltv.interval`] 
 ### Treat 4 Digit Program Date as Movie [`xmltv.date`] 
