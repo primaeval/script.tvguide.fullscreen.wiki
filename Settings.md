@@ -117,15 +117,30 @@ Delete TheLogoDB.com logo cache in "userdata\addon_data\script.tvguide.fullscree
 Crop and Resize the logos in the logo folder to fit the current epg channels per page size. This works fine in Jarvis but was having some problems resizing images with the PIL python library in Krypton. If the logos don't resize properly use Jarvis.
 ## Playback
 ### Use highest bandwidth stream from m3u url (Krypton+ fix) [`m3u.read`] 
+The code to play HLS streams in Krypton was taken out for some annoying reason. That is why I still use Jarvis for channel surfing. HLS streams can take 10 seconds to start in Krypton whereas they start instantly in Jarvis. This setting may speed up pure HLS urls to only a couple of seconds. See this thread for more info https://trac.kodi.tv/ticket/17422
 ###  [``] 
 ### Catchup Addon (plugin.video.?) [`catchup.text`] 
+Addon to use for catchup handling. It needs to be a derivative of Meta4Kodi for the url to work such as metalliq. If you have set the players correctly you should be able to play any tv show episode or movie in an addon that can find the program based on its title, year, season and episode number.
+
+This is one of three methods to launch a catchup service. The others are iSearch for Super Favourites type searches and Catchup Addon in Lab1 which can use freeform urls.
 ### Show Catchup Channel [`catchup.channel`] 
+This is an experimental feature that doesn't work too well due to limitations in the receiving addons. If you have "catchup" as the url for a channel stream this will play the channel via Meta4Kodi or derivative from the start of the current program. A pseudo channel called Meta should appear as channel 1 in the epg. 
+
+The logic is not strong enough to deal with gaps between programs due to adverts or taking too long to automatically find a program and play it via Meta.
 ### Channel Shortcuts (xmltv Ids must be Numeric) [``] 
+Use a numeric code to go straight to a channel. In the Default skin the channel number is shown in the top left as you type it.
 ### Channel Shortcut Type [`channel.shortcut`] 
+The channel number can be the index of the channel in the xmltv file found in "TVGF \ Menu \ Channels" or use the channel id in the xmltv file. If you want to match a set-top boxes numbering scheme use xmltv id. You'll have to edit the Webgrab config file to set the xmltv id properly.
 ### Start When Any Number Key Pressed (or map Shift Key to start) [`channel.shortcut.direct`] 
+If you want the number keys to go directly to the channel use this. Normally the number keys are used for channel listings, program searches and timer lists.
+
+If you turn this off you can map up a key to "Shift" to start the numeric input process.
 ### Auto-Play Channel On Numeric Input [`channel.shortcut.behaviour`] 
+Choose whether to scroll to the selected channel or play it.
 ### Channel Shortcut Digits [`channel.index.digits`] 
+Fixed number of digits to look for before playing the channel.
 ### Shortcut Editor (run the guide once to create the file) [`RunScript($CWD/ShortcutEditor.py)`] 
+If you don't generate your own xmltv file you can use this to set the numeric xmltv ids. The file ends up in "userdata\addon_data\script.tvguide.fullscreen\channel_id_shortcut.ini"
 ###  [``] 
 ### Always Open Menu on Play (Good for Touch Devices) [`play.menu`] 
 ###  [``] 
