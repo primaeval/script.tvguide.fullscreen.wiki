@@ -220,35 +220,62 @@ How many previous hours to show in the listings views. If you don't ever want to
 ### Sort Listings Views by Time [`listing.sort.time`] 
 The default listings views are sorted by Channel then Time. Choose this for just Time.
 ###  [``] 
-_### Show Up Next [`enable.nextup`] _
-_###   - Time before end in seconds to show [`nextup.time`] _
-_###   - Set display time [`enable.nextup.showTime`] _
-_###     - Time in seconds to show [`nextup.showTime`] _
+### _Show Up Next_ [`enable.nextup`] 
+###   _- Time before end in seconds to show_ [`nextup.time`] 
+###   _- Set display time_ [`enable.nextup.showTime`] 
+###     _- Time in seconds to show_ [`nextup.showTime`] 
 ###  [``] 
 ### iSearch or MySearch [`search.type`] 
+Use spoyser's Super Favourites iSearch function to search for a catchup program.
+iSearch is the Super Favourites version. MySearch is my copy of the search list. 
+
+You can copy this list from "addons\script.tvguide.fullscreen\resources\favourites.xml" to "userdata\addon_data\script.tvguide.fullscreen\favourites.xml" to add your own or just customize the one in Super Favourites
 ### Favourite Favourites [`favourites`] 
+Which favourites type addon to use for the Favourites menu item. Use Kodi Favourites, Super Favourites or my Simple Favourites addon. Simple Favourites is an easier to use addon than Super Favourites if you don't need that complexity.
 ###  [``] 
 ### Show Long Date in EPG [`date.long`] 
+Use the long or short date in the epg if your skin is low on space.
 ### Show Touch Control Buttons [`mouse.controls`] 
+Show the Touch/Mouse control buttons in the epg and osd. In a desktop system they will pop up when the mouse moves.
 ### Show Channel Logo in EPG above Program Image [`channel.logo`] 
+Show a small current channel logo above the pip program image.
 ### Show Addon Logo in EPG above Program Image [`addon.logo`] 
+Show the current mapped addon logo and name for the current selected channel above the pip program image.
 ###  [``] 
 ### Channels per Page [`channels.per.page`] 
+Number of channels per epg page. Depends on how much you like scrolling and how dense you like your text. 
+
+If you import logos from TheLogoDb and you change this you will need to reimport the logos as they are resized to fit the epg based on this setting.
 ###  [``] 
 ### Sort Order for Channels in Categories [`channel.filter.sort`] 
+This is the sort order for the Channel Categories. Sort them, leave them as they were in the xmltv file or use the order from an imported categories.ini file in Optional.
 ###  [``] 
 ### Channel Matching [`addon.match`] 
+How the fuzzy matching matches addon streams to channel names. This is the real magic of TVGF.
+
+Exact matches "BBC One" to "BBC One".
+
+Containing matches "BBC One" to "Ch. 1 BBC One HD".
+
+Everything matches "BBC1" to "Ch. 1 BBC One England HD".
+This can be slow on very low end devices but should only need to be done once per channel.
 ###  [``] 
 ### No Programs Message [`no.programs.message`] 
+How you like your no programs message. It used to be something like "Sorry. No Programs Available for this Channel".
 ###  [``] 
 ### Show Addon in Context Menu [`menu.addon`] 
+Show the current mapped addon for the channel in the main Menu.
 ### Epg Program Title Box Spacing [`epg.box.spacing`] 
+White Snow skin specific.
 ###  [``] 
 ### Last Channel Popup in OSD or ContextMenu [`last.channel.popup`] 
+White Snow skin specific.
 ###  [``] 
 ### RedrawEPG closing windows in VideoMode [`redraw.epg`] 
+White Snow skin specific.
 ###  [``] 
 ### Show dummy channels on final page [`dummy.channels`] 
+Pad the last page of the epg with dummy channels. Some skins don't need this depending on the background they use.
 ## Background
 ### Enable Background Program Image [`program.background.enabled`] 
 ### Background Image Source [`program.background.image.source`] 
