@@ -348,9 +348,11 @@ How many minutes to end an Autoplay timer after a program finishes.
 ### Clear Autoplays... [`RunScript($CWD/autoplay.py)`] 
 Clear all the Autoplays.
 ### AutoPlayWith (External Player) [``] 
-AutoPlayWith is a generic term for a timer that can lauch an external player or script to play or record a program.
+AutoPlayWith is a generic term for a timer that can launch an external player or script to play or record a program.
 
 There are three potential ways to launch an AutoPlayWith timer: a PlayerCoreFactory.xml player, a python script or an ffmpeg exe.
+
+See this file for imformation about using python scripts: https://github.com/primaeval/script.tvguide.fullscreen/blob/master/resources/playwith/readme.txt
 ### AutoPlayWiths [`autoplaywiths.enabled`] 
 Enable the AutoPlayWiths.
 ### PlayerCoreFactory.xml Player [`autoplaywiths.player`] 
