@@ -172,31 +172,58 @@ Usually playback will start in a Fullscreen window with Osd. Use this for testin
 ### Exit from EPG on Back Button [`exit.on.back`] 
 When a channel is playing the Back button will flip between the epg and the fullscreen osd video. Use this for Back to exit TVGF from the epg when playing a channel.
 ## Appearance
+Also look in Background and Lab1 for settings that control the general appearance of the epg.
 ### Skin Type [`skin.source`] 
+There are 3 places that can be used to install a skin. 
+
+"Ours" means the default "resources\skins" folder in the main addon installation location. The skins I try to keep up-to-date with the new features are "Default" and "CatBar". "CatBar" has the permanent Category Bar at the top of the screen.
+
+"Yours" means you can copy a skin folder to the "userdata\addon_data\script.tvguide.fullscreen\resources\skins" folder. You will have to create the resoures and skins folders first.
+
+"Folder" means any folder that Kodi can see. This is the location the extra addon skins use. Make sure it contains a "resources\skins" folder above the skin folder.
 ### Skin [`skin`] 
+Skin name. "Default" and "CatBar" should have most of the features of TVGF.
 ### Skin Folder (above resources/skins) [`skin.folder`] 
+Folder for Skin Type "Folder". Make sure the skin folder is below the folders "resources\skins".
 ### User Skin Name [`skin.user`] 
+User Skin Name is the name of the folder in the above folder.
 ### Small EPG Video Preview Window [`epg.video.pip`] 
+Use the small epg pip window instead of having the video show behind the epg.
 ###  [``] 
 ### Scale Program Image [`program.image.scale`] 
+If your xmltv program images are long this will crop them to the pip window. It can look bad with 4:3 or portrait images.
 ###  [``] 
 ### List View for Choose Stream [`stream.addon.list`] 
+Use a standard Kodi list dialog for the channel stream matching dialog: Choose Stream.
 ###  [``] 
 ### Up to Categories Bar [`up.cat.mode`] 
+How to access the permanent Category Bar in the "CatBar" skin and derivatives.
+
+"First Channel" will only go up on the Up key when you are at the very first channel in the epg.
+
+"Always" will go up to the Category Bar at the top of every page in the epg.
 ### Show Action Bar [`action.bar`] 
+The Action Bar is a permanent customizable list of Actions at the bottom of the screen in some skins.
 ### Down to Action Bar [`down.action`] 
+Use the down key to get to the Action Bar when you get to the bottom of a page in the epg.
 ### Reset Action Bar [`RunScript($CWD/actions.py)`] 
+Reset the Action Bar custom Actions to defaults.
 ###  [``] 
 ### Program Search in Synopsis/Title [`program.search.plot`] 
+In Program Search (4 button) you can use Title Search to include the Synopsis in the search. This is what you would expect from most online searches.
 ### Listings Views [``] 
+Listings views are all the List Views that can be brought up by the number keys: Channel Listing, Now, Next, Search, Reminders.
 ### Listing View Future Days [`listing.days`] 
+How many days to show in the above lising views.
 ### Listing View Previous Hours [`listing.hours`] 
+How many previous hours to show in the listings views. If you don't ever want to use Catchup services then set this to zero.
 ### Sort Listings Views by Time [`listing.sort.time`] 
+The default listings views are sorted by Channel then Time. Choose this for just Time.
 ###  [``] 
-### Show Up Next [`enable.nextup`] 
-###   - Time before end in seconds to show [`nextup.time`] 
-###   - Set display time [`enable.nextup.showTime`] 
-###     - Time in seconds to show [`nextup.showTime`] 
+_### Show Up Next [`enable.nextup`] _
+_###   - Time before end in seconds to show [`nextup.time`] _
+_###   - Set display time [`enable.nextup.showTime`] _
+_###     - Time in seconds to show [`nextup.showTime`] _
 ###  [``] 
 ### iSearch or MySearch [`search.type`] 
 ### Favourite Favourites [`favourites`] 
