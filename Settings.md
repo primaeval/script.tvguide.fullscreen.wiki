@@ -350,7 +350,9 @@ Clear all the Autoplays.
 ### AutoPlayWith (External Player) [``] 
 AutoPlayWith is a generic term for a timer that can launch an external player or script to play or record a program.
 
-There are three potential ways to launch an AutoPlayWith timer: a PlayerCoreFactory.xml player, a python script or an ffmpeg exe.
+There are three potential ways to launch an AutoPlayWith timer: a PlayerCoreFactory.xml player, a python script or an ffmpeg exe. 
+
+The AutoPlayWith function will first check if the ffmpeg exe location is set, then if the python script exists, if not it will check for a PlayerCoreFactory Player.
 
 See this file for imformation about using python scripts: https://github.com/primaeval/script.tvguide.fullscreen/blob/master/resources/playwith/readme.txt
 ### AutoPlayWiths [`autoplaywiths.enabled`] 
@@ -371,12 +373,14 @@ How many minutes to start an AutoPlayWith timer before a program starts.
 How many minutes to end an AutoPlayWith timer after a program finishes.
 ### Clear Autoplaywiths... [`RunScript($CWD/autoplaywith.py)`] 
 Clear all the AutoPlayWiths.
-## 30140
-### 30137 [``] 
-### 30138 [``] 
+## Reset Database
+Try "Settings \ Source \ Reset on Start" before trying these more comprehensive resets.
 ### Reset EPG Data [`RunScript($CWD/ResetDatabase.py, 1)`] 
+Just try to clear the Channel and Program tables from the source.db file.
 ### Reset Everything [`RunScript($CWD/ResetDatabase.py, 2)`] 
+Delete the database and ini files. This is a pretty hard reset.
 ## VPN
+Automatic vpn switching on channel start with Zomboided's service.vpn.manager addon.
 ### VPN Manager Connection Switching [``] 
 ### Install VPN Manager to switch VPN with channels [``] 
 ###   https://github.com/Zomboided/service.vpn.manager [``] 
@@ -384,16 +388,26 @@ Clear all the AutoPlayWiths.
 ### Use VPN Mgr filtering for channel add-ons [`vpnmgr.connect`] 
 ### Always revert to previous VPN state [`vpnmgr.default`] 
 ## Lab1
+Various program image and assorted settings that are still a bit experimental.
 ### Custom Category Order (use | to seperate) [`cat.order`] 
+Custom Channel Category sort order if you must have Sport before Kids.
 ### Find Program Images from OMDb/TVDb/IMDb [`find.program.images`] 
+Try to find missing program images from various sources. This shouldn't really be used as your primary source of program images unless your xmltv file doesn't have many.
 ### OMDb Image and Plot Search [`omdb`] 
+Use the OMDb to find program images and plots.
 ### TVDb/IMDb Image Search [`tvdb.imdb`] 
+Use the TVDb for TV Shows and IMDb for Movies missing images.
 ### TVDb Matching [`tvdb.match`] 
+How fuzzy to match the TV Show to the TVDb program.
 ### IMDb Matching [`imdb.match`] 
+How fuzzy to match the Movie to the IMDb search result.
 ### Use Better Resolution IMDb Image (takes longer) [`imdb.big`] 
+Choose speed or quality.
 ### Clear OMDb/TVDb/IMDb Image Match Cache [`RunScript($CWD/ResetDatabase.py, 3)`] 
+Clear the rotating cache of program image matches.
 ###  [``] 
-### Use Program Image from Source [`program.image`] 
+### Use Program Image from Source [`program.image`]
+Disable the xmltv program images.
 ###  [``] 
 ### Fall back to Channel Logo for Program Image [`program.channel.logo`] 
 ###  [``] 
