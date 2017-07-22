@@ -277,19 +277,34 @@ White Snow skin specific.
 ### Show dummy channels on final page [`dummy.channels`] 
 Pad the last page of the epg with dummy channels. Some skins don't need this depending on the background they use.
 ## Background
+Background images for epg customization. Some skins will totally override the settings here and do their own thing. Use Default and CatBar to see what these settings do.
 ### Enable Background Program Image [`program.background.enabled`] 
+Show the current selected program's image behind the epg. This only looks good if the program image has high enough resolution. It can also be useful if you are watching a channel in the pip window and also want to see other program images to choose your next channel.
 ### Background Image Source [`program.background.image.source`] 
+Background image location: local device and network or internet. The background will be stretched to 1280x720 pixels. 
+
+Choose None to use a solid colour.
 ### Background Image File [`program.background.image`] 
+Background image file location.
 ### Background Image Url [`program.background.image.url`] 
+Background image url.
 ### Pick Image [`RunScript($CWD/PickImage.py,remote,program.background.image.url)`] 
+Choose a background image from Pixabay. This was intended to use the Google Image search but they have made it too hard to use these days, probably due to copyright issues.
 ### Background EPG Colour [`program.background.color`] 
+If the Background Image Source is None you can choose a colour for the background.
 ### Flat Background Image [`program.background.flat`] 
+Flat or textured background image for use with the Background EPG Colour setting.
 ### Background Image Texture [`program.background.texture.url`] 
+Image file that can be used as a texture with the background colour tint.
 ### Pick Texture [`RunScript($CWD/PickImage.py,both,program.background.texture.url)`] 
 ### EPG Timebar Colour [`timebar.color`] 
+Colour of the epg time marker.
 ### EPG Text Colour [`epg.nofocus.color`] 
+Colour of the epg programs.
 ### EPG Text Colour Highlight [`epg.focus.color`] 
+Colour of focused epg programs
 ### Categories Background Colour [`categories.background.color`] 
+Colour of the pop-up Category Bar background.
 ## 30114
 ### 30900 [`autostart`] 
 ###  [``] 
