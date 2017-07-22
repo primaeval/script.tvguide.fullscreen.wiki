@@ -305,36 +305,70 @@ Colour of the epg programs.
 Colour of focused epg programs
 ### Categories Background Colour [`categories.background.color`] 
 Colour of the pop-up Category Bar background.
-## 30114
-### 30900 [`autostart`] 
+## Startup
+Starting and Background Update settings. Save yourself a lot of waiting by using an overnight update timer.
+### Autostart TV Guide Fullscreen when Kodi starts up [`autostart`] 
+Open TVGF when Kodi starts just like a set-top box.
 ###  [``] 
-### 30400 [`background.service`] 
+### Background Update Service [`background.service`] 
+Turn this on if you don't like waiting around.
 ### Update on Login [`background.startup`] 
+Update the xmltv programs as soon as Kodi reaches the login phase of startup.
 ### Service Schedule Type [`service.type`] 
-### 30401 [`service.interval`] 
+Run the background update every x hours or at a specific time of day.
+### Service Interval [`service.interval`] 
+Background update period.
 ### Service Time [`service.time`] 
+Time of day to do a background update.
 ### Update Addon Folders Too [`service.addon.folders`] 
+Refresh all the Addon Folders when you do an update in case your addon streams change frequently.
+
+This may mess up your current folder view if the addons change the view type themselves. eg from List View to Thumbnail View.
 ### Notify when Finished [`background.notify`] 
+Popup a notification when the xmltv file has been read and parsed.
 ### Update Notification Progress [`update.progress`] 
+Show the xmltv parsing notification progress. If you start the guide when an update is happening you won't get the latest changes. Patience you must have, my young padawan.
 ## Program Scheduler
+Reminders, autoplay timers and recording.
 ### Reminders (5 Minutes Before) [``] 
 ### Reminders [`notifications.enabled`] 
+Enable the Reminder notifications when a program is about to start. Reminders can be set for a single program or any occurance of that program name.
 ### Clear Reminders... [`RunScript($CWD/notification.py)`] 
+Clear the list of Reminders.
 ### Autoplay: OSD will not be available [``] 
+Play a program when an Autoplay timer is set for it. Once or Always.
 ### Autoplays [`autoplays.enabled`] 
+Disable all Autoplays.
 ### Stop After Play [`autoplays.stop`] 
+Leave the channel playing after an Autoplay timer finishes.
 ### Minutes before [`autoplays.before`] 
+How many minutes to start an Autoplay timer before a program starts.
 ### Minutes after [`autoplays.after`] 
+How many minutes to end an Autoplay timer after a program finishes.
 ### Clear Autoplays... [`RunScript($CWD/autoplay.py)`] 
+Clear all the Autoplays.
 ### AutoPlayWith (External Player) [``] 
+AutoPlayWith is a generic term for a timer that can lauch an external player or script to play or record a program.
+
+There are three potential ways to launch an AutoPlayWith timer: a PlayerCoreFactory.xml player, a python script or an ffmpeg exe.
 ### AutoPlayWiths [`autoplaywiths.enabled`] 
+Enable the AutoPlayWiths.
 ### PlayerCoreFactory.xml Player [`autoplaywiths.player`] 
+If this is set the PlayerCoreFactory.xml Player will be used for the AutoPlayWith timer. 
+
+Some useful info can be found here http://kodi.wiki/view/External_players and here https://github.com/NapoleonWils0n/kodi-playercorefactory
 ### Stop After Play [`autoplaywiths.stop`] 
+Run the stop script when the AutoPlayWith finishes.
 ### ffmpeg Program [`autoplaywiths.ffmpeg`] 
+Location of the ffmpeg.exe executable. Make sure it has the right permissions and has executable flags set.
 ### ffmpeg Output Folder [`autoplaywiths.folder`] 
-### Minutes before [`autoplaywiths.before`] 
+Where you want the ffmpeg recordings to go.
+### Minutes before [`autoplaywiths.before`]
+How many minutes to start an AutoPlayWith timer before a program starts.
 ### Minutes after [`autoplaywiths.after`] 
+How many minutes to end an AutoPlayWith timer after a program finishes.
 ### Clear Autoplaywiths... [`RunScript($CWD/autoplaywith.py)`] 
+Clear all the AutoPlayWiths.
 ## 30140
 ### 30137 [``] 
 ### 30138 [``] 
