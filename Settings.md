@@ -410,55 +410,100 @@ Clear the rotating cache of program image matches.
 Disable the xmltv program images.
 ###  [``] 
 ### Fall back to Channel Logo for Program Image [`program.channel.logo`] 
+Show the channel logo in the pip window if there is no program image. This could look very ugly if you have low resolution channel logos.
 ###  [``] 
 ### Append (Folder) to Name on Add Folder [`append.folder`] 
+Append the folder name to the Addon Folders added in "Stream Setup \ Browse".
 ### EPG Font [`epg.font`] 
+Choose a different font than font13 for the programs in the epg grid. If you really want custom fonts that your skin doesn't provide you have to add them in the skins font folder. There are some detailed instructions in the White Snow skin addon.
 ###  [``] 
 ### Action Editor [`RunScript($CWD/ActionEditor.py)`] 
+Customize most of the keyboard shortcuts. You also need to use something like "Keymap Editor" to map a physical button to the Action. Using Actions instead of just buttons allows you to use some mouse actions too.
 ### Custom Command for MINE [`mine1`] 
+There is a button in the epg mouse overlay called MINE that you can set a custom Kodi commmand for.
 ### Format: %Y year %m month %d day %H hour %M minute %D duration(minutes) [``] 
 ### %I channel id %T program title %S season %E episode [``] 
 ### Mangage Catchup Urls [`RunScript($CWD/catchup.py)`] 
+You can launch a catchup command from any program based on its time, name, season and episode. This command manages the list of commands. 
+
+It means you can bypass the Meta/iSearch catchup buttons and go directly to your addon or pvr backend server for catchup programs. This is a very powerful new addition.
 ### Ask to Catchup [`catchup.dialog`] 
+When to add the list of catchup urls to a dialog to play the channel or catchup url. Always, Never, after the program has started or after the program has finished.
 ## Lab2
 ### Experimental Alternative Data Sources [``] 
 ### (OK this dialog and return after changing source) [``] 
+Very important!
 ### Data Source [`source.source`] 
 ### Sports Fixtures [``] 
+Not currently working.
 ### Include Sports Fixtures in xmltv Source [`fixtures`] 
+Not currently working.
 ### Sports Fixtures Country Code [`fixtures.country`] 
+Not currently working.
 ### Sports Fixtures Time Zone [`fixtures.timezone`] 
-### tvguide.co.uk [``] 
+Not currently working.
+### tvguide.co.uk [``]
+Great source of channels for the UK. 
 ### tvguide.co.uk Days [`tvguide.co.uk.days`] 
+How many days ahead to grab data for. Use at least 2 if you watch TV late at night.
 ### tvguide.co.uk Provider [`tvguide.co.uk.systemid`] 
+Choose the provider such as Sky, BT, Freeview.
 ### tvguide.co.uk email (overrides Provider) [`tvguide.co.uk.email`] 
+Very quick setup procedure. Make a custom channel list at tvguide.co.uk and use the email address here to automate adding channels.
 ### yo.tv [``] 
+Lots of providers from most major countries around the world.
 ### yo.tv Countries (OK Dialog After Selecting yo.tv Source) [`RunScript($CWD/yo.py, 1)`] 
+Choose one or more yo.tv countries to add channels from.
 ### yo.tv Providers (OK Dialog After Selecting Countries) [`RunScript($CWD/yo.py, 2)`] 
+Choose the tv guide providers from each yo.tv country.
 ### SchedulesDirect [``] 
+SchedulesDirect is a very comprehensive service for epg data from around the world. It costs a very reasonable $25/year. There are no program images but you can use the services in Lab1 to find some.
 ### SD-Username [`sd.username`] 
+SchedulesDirect username.
 ### SD-Password [`sd.password`] 
+SchedulesDirect password.
 ### SD-Changed [`sd.changed`] 
+Hidden setting.
+
 ### Change SchedulesDirect-Login [`RunScript($CWD/editor.py, 1)`] 
+SchedulesDirect login.
 ### Add lineup [`RunScript($CWD/editor.py, 2)`] 
+Add a tv guide provider from your countries of choice.
 ### Edit channels [`RunScript($CWD/editor.py, 3)`] 
+Subscribe to some of the tv guide provider's channels.
 ### Delete lineup [`RunScript($CWD/editor.py, 4)`] 
+Remove a provider.
 ### Days of guide data to load [`sd.range`] 
-### 30128 [`sd.interval`] 
+Number of days to download.
+### File download interval [`sd.interval`] 
+When to download new SchedulesDirect data.
 ## Lab3
 ### Secondary XMLTV File [``] 
+Merge in another xmltv file to your primary one. Make sure your main xmltv file works ok first.
 ### XMLTV Secondary Source [`xmltv2.enabled`] 
+Enable a secondary xmltv file.
 ### XMLTV Secondary Source Type [`xmltv2.type`] 
+Local or internet xmltv file source.
 ### XMLTV Secondary File [`xmltv2.file`] 
+Local xmltv file.
 ### XMLTV Secondary Url [`xmltv2.url`] 
+xmltv url.
 ## Backup
 ### Clear Channel Mappings [`RunScript($CWD/backup.py,5)`] 
+Clear all the chosen channel streams.
 ### Export Channel Mappings [`RunScript($CWD/backup.py,1)`] 
+Export the channel stream mappings to 'special://profile/addon_data/script.tvguide.fullscreen/custom_stream_urls.ini'
 ### Import Channel Mappings [`RunScript($CWD/backup.py,2)`] 
+Import the channel stream mappings from 'special://profile/addon_data/script.tvguide.fullscreen/custom_stream_urls.ini'
 ###  [``] 
 ### Clear Alternative Channel Mappings [`RunScript($CWD/backup.py,6)`] 
+Clear all the alternative channel streams.
 ### Export Alternative Channel Mappings [`RunScript($CWD/backup.py,3)`] 
+Export the alternative channel mappings to 'special://profile/addon_data/script.tvguide.fullscreen/alt_custom_stream_urls.tsv'. Note this is a tab seperated file.
 ### Import Alternative Channel Mappings [`RunScript($CWD/backup.py,4)`] 
+Import the alternative channel stream mappings from 'special://profile/addon_data/script.tvguide.fullscreen/alt_custom_stream_urls.tsv'
 ###  [``] 
 ### Download All Addon Folder Logos [`RunScript($CWD/logos.py)`] 
+Download all the channel logos for the Addon Folders you added in "Stream Setup \ Browse". They end up in directories with the addon id here 'special://profile/addon_data/script.tvguide.fullscreen/addon_logos/'
 ### Download All Channel Logos [`RunScript($CWD/channel_logos.py)`] 
+Download all the current channel logos here "special://profile/addon_data/script.tvguide.fullscreen/channel_logos/"
